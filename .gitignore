@@ -1,0 +1,19 @@
+# Virtual environment
+venv/
+
+# Raw dataset (too large for GitHub)
+data/raw/
+
+# Word list (auto-downloaded)
+data/words_alpha.txt
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
+
+# Model checkpoint (optional — remove this line if you want to include it)
+model/best_model.pth
